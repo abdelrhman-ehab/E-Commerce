@@ -1,0 +1,134 @@
+a {
+    text-decoration: none;
+    color: black;
+}
+
+p{
+  margin: 0;
+}
+
+
+.pointer{
+  cursor: pointer;
+}
+
+.errorbg{
+  background-color: rgba(255, 0, 0, 0.115);
+  border-radius: 7px;
+}
+
+.footer{
+  background-color: #F8F9FA;
+}
+
+.mx-h{
+  height: 80vh;
+}
+
+.active {
+    color: #0D6EFD !important;
+}
+
+.col-content{
+  border-radius: 10px;
+}
+
+.cursor-auto{
+  cursor: auto;
+}
+
+.category-img{
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+
+.h-500{
+  height: 500px !important;
+  object-position: 50% 50% !important;
+}
+
+
+
+/* Both arrows */
+.slick-prev:before,
+.slick-next:before {
+  color: black !important; /* orange */
+  font-size: 28px; /* make them larger if you want */
+  opacity: 1; /* ensure visibility */
+}
+
+
+
+/* HTML: <div class="loader"></div> */
+.loader {
+  width: 24px;
+  margin: 0px 13px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: white;
+  -webkit-mask: radial-gradient(circle closest-side at 50% 40%,#0000 94%, #000);
+  transform-origin: 50% 40%;
+  animation: l25 1s infinite linear;
+}
+@keyframes l25 {
+  100% {transform: rotate(1turn)}
+}
+
+/* HTML: <div class="loader"></div> */
+.loadingSpinner {
+  width: 65px;
+  aspect-ratio: 1;
+  position: relative;
+}
+.loadingSpinner:before,
+.loadingSpinner:after {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto 0;
+  aspect-ratio: 1;
+  border-radius: 50px;
+  box-shadow: 0 0 0 3px inset #0D6EFD;
+  animation: l5 1s infinite linear alternate;
+}
+.loadingSpinner:after {
+  inset: auto 0 0 auto;
+  animation-delay: -1s;
+}
+@keyframes l5 {
+  0% {
+    width: 20px;
+  }
+  100% {
+    width: 50px;
+  }
+}
+
+
+
+
+
+/* dark mood */
+[data-bs-theme="light"] a,
+[data-bs-theme="light"] .nav-link {
+  color: rgba(0, 0, 0, 0.763) !important; /* Bootstrap primary blue */
+  text-decoration: none;
+}
+
+[data-bs-theme="light"] a:hover,
+[data-bs-theme="light"] .nav-link:hover {
+  color: black !important;
+}
+
+/* Dark mode link colors */
+[data-bs-theme="dark"] a,
+[data-bs-theme="dark"] .nav-link {
+  color: rgba(255, 255, 255, 0.79) !important; /* softer light-blue */
+  text-decoration: none;
+}
+
+[data-bs-theme="dark"] a:hover,
+[data-bs-theme="dark"] .nav-link:hover {
+  color: white !important;
+}
